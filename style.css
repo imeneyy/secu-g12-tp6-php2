@@ -1,0 +1,180 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+#table_container {
+    width: 80%;
+    margin: 30px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #087eae;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+.col_number {
+    text-align: center;
+    width: 12%;
+}
+
+.col_text {
+    text-align: left;
+}
+
+.col_chkbox {
+    text-align: center;
+    width: 12%;
+}
+
+.row {
+    background-color: white;
+}
+
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+#p1,
+#p2,
+#p3 {
+    background-color: #eeeeee;
+    font-weight: bold;
+    padding: 12px;
+}
+
+#p3 {
+    text-align: right;
+}
+
+#container_btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+#container_btn form {
+    margin: 0;
+}
+
+#form_container {
+    width: 400px;
+    max-width: 100%;
+    margin: 50px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.form_group {
+    margin-bottom: 18px;
+}
+
+.form_label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+
+.btn_add,
+.btn_del,
+.btn_consol {
+    display: inline-block;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn_add {
+    background-color: #219447;
+}
+
+.btn_del {
+    background-color: #df3030;
+}
+
+.btn_consol {
+    background-color: #b58a00;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-blue {
+    background-color: #1675ad;
+}
+
+.error {
+    padding: 10px;
+    margin-bottom: 15px;
+    background-color: #ffe1e1;
+    color: #c00000;
+    border-radius: 4px;
+}
+
+.json-box {
+    padding: 20px;
+    background-color: #222;
+    color: #eee;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+.json-box pre {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.controls {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.form_field {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form_buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
